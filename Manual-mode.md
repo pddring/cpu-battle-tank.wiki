@@ -1,0 +1,1 @@
+Manual mode is just for you to experiment with moving the tank and shooting. 
