@@ -13,5 +13,5 @@ If you want to download, edit or extend the project, you can get all the source 
 
 ## Controlling the tank ##
 There are two ways of controlling a tank:
-* [Manual mode]: use a gaming controller to move and shoot
-* [CPU mode]: write code for a Little Man Computer CPU that controls the tank
+* [[Manual mode]]: use a gaming controller to move and shoot
+* [[CPU mode]]: write code for a Little Man Computer CPU that controls the tank
