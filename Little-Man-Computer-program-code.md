@@ -10,4 +10,3 @@ They can start with // or ;
 
     // this is a comment
     ; this is also a comment
-
