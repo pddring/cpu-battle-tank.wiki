@@ -1,5 +1,7 @@
 ## Intro ##
 ![Battle Tank logo](https://cloud.githubusercontent.com/assets/760604/6564279/32d2dd9e-c69f-11e4-8a5c-382d910992e5.png)
+
+
 CPU Battle Tanks is designed for Computer Science students learning how Central Processing Units work with low level assembly language instructions.
 
 The game involves a set of challenges where you can control a tank to move, collect items and destroy items.
