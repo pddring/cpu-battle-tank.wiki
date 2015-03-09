@@ -10,3 +10,5 @@ They can start with // or ;
 
     // this is a comment
     ; this is also a comment
+
+For more information about writing code for a Little Man Computer CPU, see this wikipedia page: http://en.wikipedia.org/wiki/Little_man_computer
