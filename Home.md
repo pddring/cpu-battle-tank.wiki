@@ -11,6 +11,8 @@ Each tank is controlled by a processor that is compatible with the Little Man Co
 ## Getting Started ##
 You can play CPU Battle Tanks here: http://pddring.github.io/cpu-battle-tank/
 
+You can watch a getting started video here: https://www.youtube.com/watch?v=9JgtS8XH-X0
+
 If you want to download, edit or extend the project, you can get all the source code here: https://github.com/pddring/cpu-battle-tank
 
 ## Controlling the tank ##
